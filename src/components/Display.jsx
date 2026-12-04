@@ -1,3 +1,4 @@
+import "./Display.css";
 export default function Display({history, value}){
     return(
         <div className="main-disp">
