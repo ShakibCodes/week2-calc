@@ -8,7 +8,6 @@ export default function Keypad({onButtonClick}) {
             "1", "2", "3", "+",
             "0", ".", "="
         ];
-
     return (
         <div className="keypad">
             {keys.map((key) => (
@@ -16,7 +15,8 @@ export default function Keypad({onButtonClick}) {
                     key={key}
                     label={key}
                     extraClass={
-                        key === "C" || key === "0" ? "wide-btn" :
+                        key ==="C" ? "specific-clear":
+                        key === "0" ? "wide-btn" :
                         key === "DEL" ? "delete-btn" :
                         ["+", "-", "*", "/"].includes(key) ? "operator-btn" :
                         key === "=" ? "equals-btn" : ""

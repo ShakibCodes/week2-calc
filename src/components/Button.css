@@ -9,9 +9,6 @@ button {
     cursor: pointer;
 }
 
-.clear-btn {
-    background-color: #dc4545;
-}
 
 .delete-btn {
     background-color: #d97706;
@@ -26,4 +23,9 @@ button {
 }
 .wide-btn {
     grid-column: span 2;
+}
+
+.specific-clear{
+    grid-column: span 2;
+    background-color: rgb(175, 114, 114);
 }

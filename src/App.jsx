@@ -98,7 +98,6 @@ function App(){
   return(
     <div className="calculator">
       <h2>Calculator</h2>
-      <br/>
       <Display
         history={history}
         value={currentValue}
